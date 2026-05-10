@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navi{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    background-color: black;
+    color: white;
+    justify-content: space-between;
+    position: relative;
+    position: sticky;
+    top: 0;
+    
+}
+.navi h1{
+    width: 50%;
+    margin-left: 35px;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    top: 50%;
+
+
+}
+ul{
+    list-style-type: none;
+    float: left;
+    padding: 15px;
+    color: white;
+    
+
+}
+ul li{
+    text-decoration: none;
+    float: left;
+    padding: 15px 20px;
+    gap: 25px;
+}
+ul li a{
+    text-decoration: none;
+    color: white;
+    padding: 5px ;
+  
+}
+ul li a:hover{
+    background-color: blue;
+    color: white;
+}
+.hero h1{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-top: 120px;
+    padding-bottom: 50px;
+
+}
+.hero{
+    width: 100%;
+    height: 650px;
+    background-image: url(/Asset/02.jpg);
+    background-repeat: no-repeat;
+    background-size:cover ;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+.hero p{
+    color: white;
+    padding-bottom: 20px;
+    text-align: center;
+}
+.hero button{
+    width: 90px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: rgb(238, 190, 101);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+/* sec-about */
+.about{
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: space-between;
+}
+.image{
+    width: 50%;
+    
+}
+.image img{
+    margin-top: 200px;
+    margin-left: 40%;
+
+}
+.about_cont{
+    width: 50%;
+    
+}
+.about_cont h1{
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 180px;
+    position: relative;
+}
+.about_con h3{
+    margin-left: 0;
+
+
+}
+.about_con p{
+    margin-top: 30px;
+
+}
+.para{
+    margin-top: 80px;
+}
+
+
+
+
+.sk_p{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    align-items: center;
+}
+.sk_p h1{
+    font-size: 30px;
+    font-weight: 300;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+  
+
